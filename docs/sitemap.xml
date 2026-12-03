@@ -11,11 +11,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://forcewin-ict.jp/recruit/admin/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://forcewin-ict.jp/recruit/manager/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
